@@ -1,4 +1,4 @@
-CLIMATE 410 — Final Project: Seasonal Lake Temperature
+CLIMATE 410 — Final Project: Seasonal Lake Temperature.
 This repository contains a complete student lab handout, a worked answer key, and a one-file Python implementation. All five required tasks use the same parameters in the handout, key, and code. 
 Files
 - lake_temperature_finalproject.py — runnable Euler lake model, validations, and Figures 1–7.
