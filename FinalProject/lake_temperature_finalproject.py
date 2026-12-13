@@ -1,10 +1,9 @@
 """CLIMATE 410 | Final Project: Seasonal Lake Temperature.
 
 One self-contained, reproducible Python script implementing the FIVE tasks in
-FinalProject_Assignment_Document, plus an optional two-week warm-air spell.
+FinalProject_Assignment_Document.
 Run: python lake_temperature_finalproject.py
-Figures are DISPLAYED, not saved by default. To save figures for an answer key:
-    python lake_temperature_finalproject.py --save-figures
+Figures are DISPLAYED, not saved by default. 
 Requires: numpy, matplotlib. No external files or data.
 """
 
